@@ -92,7 +92,7 @@ object WardrobeScreen : Screen(CommonText.EMPTY) {
         val footer = LayoutFactory.horizontal(BUTTON_SPACING) {
             val menu = (screen as? AbstractContainerScreen<*>)?.menu
 
-            val backItem = menu?.slots?.getOrNull(GO_BACK_SLOT)?.item?.typeHolder()?.value()
+            val backItem = menu?.slots?.getOrNull(GO_BACK_SLOT)?.item?.item
             if (backItem != Items.AIR) {
                 probablyHasBackArrow = backItem == Items.ARROW
             }
